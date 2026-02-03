@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise - Page 5</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="content-wrapper">
+        <h1 class="header_text">
+          Your birthday.exe is ready to compile! 💻
+        </h1>
+        
+        <p class="subtitle">Just hit RUN already...</p>
+
+        <div class="gif_container">
+          <img
+            src="https://media.giphy.com/media/l3q2XhfQ8oCkm1Ts4/giphy.gif"
+            alt="Computer"
+            class="main-gif"
+          />
+        </div>
+
+        <div class="buttons">
+          <button class="btn btn-yes" id="yesButton" onclick="nextPage()">
+            <span>Run Program ▶️</span>
+          </button>
+
+          <button
+            class="btn btn-no"
+            id="noButton"
+            onmouseover="moveButton()"
+            onclick="moveButton()"
+          >
+            <span>Terminate! ⏹️</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function nextPage() {
+        window.location.href = "page6.html";
+      }
+
+      function moveButton() {
+        var x =
+          Math.random() *
+          (window.innerWidth - document.getElementById("noButton").offsetWidth);
+        var y =
+          Math.random() *
+          (window.innerHeight - document.getElementById("noButton").offsetHeight);
+
+        document.getElementById("noButton").style.left = `${x}px`;
+        document.getElementById("noButton").style.top = `${y}px`;
+      }
+    </script>
+  </body>
+</html>

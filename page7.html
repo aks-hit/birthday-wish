@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise - Page 7</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="content-wrapper">
+        <h1 class="header_text">
+          Final boss level: Accept the wish? 🎮
+        </h1>
+        
+        <p class="subtitle">No save points. No rage quit. Just click YES!</p>
+
+        <div class="gif_container">
+          <img
+            src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif"
+            alt="Drumroll"
+            class="main-gif"
+          />
+        </div>
+
+        <div class="buttons">
+          <button class="btn btn-yes" id="yesButton" onclick="nextPage()">
+            <span>Game Over = Victory! 🏆</span>
+          </button>
+
+          <button
+            class="btn btn-no"
+            id="noButton"
+            onmouseover="moveButton()"
+            onclick="moveButton()"
+          >
+            <span>Respawn! 🔄</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function nextPage() {
+        window.location.href = "final.html";
+      }
+
+      function moveButton() {
+        var x =
+          Math.random() *
+          (window.innerWidth - document.getElementById("noButton").offsetWidth);
+        var y =
+          Math.random() *
+          (window.innerHeight - document.getElementById("noButton").offsetHeight);
+
+        document.getElementById("noButton").style.left = `${x}px`;
+        document.getElementById("noButton").style.top = `${y}px`;
+      }
+    </script>
+  </body>
+</html>

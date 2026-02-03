@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="content-wrapper">
+        <h1 class="header_text">
+          Hey Mr. "I Don't Do Birthdays" 🙄
+        </h1>
+        
+        <p class="subtitle">Think you can escape this one?</p>
+
+        <div class="gif_container">
+          <img
+            src="https://media.giphy.com/media/g5R9dok94mrIvplmZd/giphy.gif"
+            alt="Celebration"
+            class="main-gif"
+          />
+        </div>
+
+        <div class="buttons">
+          <button class="btn btn-yes" id="yesButton" onclick="nextPage()">
+            <span>Fine, Whatever 😒</span>
+          </button>
+
+          <button
+            class="btn btn-no"
+            id="noButton"
+            onmouseover="moveButton()"
+            onclick="moveButton()"
+          >
+            <span>Nope! 🏃‍♂️</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function nextPage() {
+        window.location.href = "page2.html";
+      }
+
+      function moveButton() {
+        var x =
+          Math.random() *
+          (window.innerWidth - document.getElementById("noButton").offsetWidth);
+        var y =
+          Math.random() *
+          (window.innerHeight - document.getElementById("noButton").offsetHeight);
+
+        document.getElementById("noButton").style.left = `${x}px`;
+        document.getElementById("noButton").style.top = `${y}px`;
+      }
+    </script>
+  </body>
+</html>
